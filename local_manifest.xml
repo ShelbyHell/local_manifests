@@ -6,6 +6,7 @@
   Place at: .repo/local_manifests/local_manifest.xml
 -->
 <manifest>
+  <remove-project name="PixelOS-AOSP/android_build_soong" />
   <project path="build/soong" name="ShelbyHell/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" revision="seventeen"/>
 
   <project path="agents" name="me-cafebabe-aosp-mainline/android_agents" remote="github" revision="master">

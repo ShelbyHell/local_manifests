@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Local manifest for PixelOS
+  Base: PixelOS seventeen (Android 17)
+  Custom projects: build/soong and agents
+  Place at: .repo/local_manifests/local_manifest.xml
+-->
+<manifest>
+  <project path="build/soong" name="ShelbyHell/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" revision="seventeen"/>
+
+  <project path="agents" name="me-cafebabe-aosp-mainline/android_agents" remote="github" revision="master">
+    <linkfile src="AGENTS.md" dest="AGENTS.md" />
+    <linkfile src="AGENTS.md" dest="CLAUDE.md" />
+    <linkfile src="AGENTS.md" dest="GEMINI.md" />
+
+    <linkfile src="skills" dest=".agents/skills" />
+    <linkfile src="skills" dest=".claude/skills" />
+    <linkfile src="skills" dest=".github/skills" />
+  </project>
+</manifest>

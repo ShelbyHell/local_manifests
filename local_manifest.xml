@@ -6,6 +6,8 @@
   Place at: .repo/local_manifests/local_manifest.xml
 -->
 <manifest>
+  <remove-project name="platform/build/blueprint" />
+  <project path="build/blueprint" name="ShelbyHell/android_build_blueprint" groups="pdk,tradefed" remote="github" revision="seventeen"/>
   <remove-project name="PixelOS-AOSP/android_build_soong" />
   <project path="build/soong" name="ShelbyHell/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" revision="seventeen"/>
 

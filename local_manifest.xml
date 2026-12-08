@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Local manifest for PixelOS
-  Base: PixelOS seventeen (Android 17)
-  Custom projects: build/soong and agents
-  Place at: .repo/local_manifests/local_manifest.xml
--->
 <manifest>
   <remove-project name="platform/build/blueprint" />
   <project path="build/blueprint" name="ShelbyHell/android_build_blueprint" groups="pdk,tradefed" remote="github" revision="seventeen"/>
   <remove-project name="PixelOS-AOSP/android_build_soong" />
   <project path="build/soong" name="ShelbyHell/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" revision="seventeen"/>
+
+  <!-- Device sources -->
+  <project path="device/motorola/sm6450-common" name="Motorola-Parrot/android_device_motorola_sm6450-common" remote="github" revision="seventeen" />
+  <project path="device/motorola/mumba" name="Motorola-Parrot/android_device_motorola_mumba" remote="github" revision="seventeen" />
+  <project path="vendor/motorola/sm6450-common" name="Motorola-Parrot/proprietary_vendor_motorola_sm6450-common" remote="github" revision="lineage-24.0" />
+  <project path="vendor/motorola/mumba" name="Motorola-Parrot/proprietary_vendor_motorola_mumba" remote="github" revision="lineage-24.0" />
+
+  <!-- Kernel sources -->
+  <project path="kernel/motorola/sm6450" name="Motorola-Parrot/android_kernel_motorola_sm6450" remote="github" revision="lineage-24.0" />
+  <project path="kernel/motorola/sm6450-modules" name="Motorola-Parrot/android_kernel_motorola_sm6450-modules" remote="github" revision="lineage-24.0" />
+  <project path="kernel/motorola/sm6450-devicetrees" name="Motorola-Parrot/android_kernel_motorola_sm6450-devicetrees" remote="github" revision="lineage-24.0" />
 
   <project path="agents" name="me-cafebabe-aosp-mainline/android_agents" remote="github" revision="master">
     <linkfile src="AGENTS.md" dest="AGENTS.md" />

@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remove-project name="platform/build/blueprint" />
+  <!--<remove-project name="platform/build/blueprint" />
   <project path="build/blueprint" name="ShelbyHell/android_build_blueprint" groups="pdk,tradefed" remote="github" revision="seventeen"/>
   <remove-project name="PixelOS-AOSP/android_build_soong" />
   <project path="build/soong" name="ShelbyHell/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="github" revision="seventeen"/>
 
-  <!-- Device sources -->
   <project path="device/motorola/sm6450-common" name="Motorola-Parrot/android_device_motorola_sm6450-common" remote="github" revision="seventeen" groups="qcom,motorola" />
   <project path="device/motorola/mumba" name="Motorola-Parrot/android_device_motorola_mumba" remote="github" revision="seventeen" groups="qcom,motorola" />
   <project path="vendor/motorola/sm6450-common" name="Motorola-Parrot/proprietary_vendor_motorola_sm6450-common" remote="github" revision="lineage-24.0" groups="qcom,motorola" />
   <project path="vendor/motorola/mumba" name="Motorola-Parrot/proprietary_vendor_motorola_mumba" remote="github" revision="lineage-24.0" groups="qcom,motorola" />
 
-  <!-- Kernel sources -->
   <project path="kernel/motorola/sm6450" name="Motorola-Parrot/android_kernel_motorola_sm6450" remote="github" revision="lineage-24.0" groups="qcom,motorola" />
   <project path="kernel/motorola/sm6450-modules" name="Motorola-Parrot/android_kernel_motorola_sm6450-modules" remote="github" revision="lineage-24.0" groups="qcom,motorola" />
   <project path="kernel/motorola/sm6450-devicetrees" name="Motorola-Parrot/android_kernel_motorola_sm6450-devicetrees" remote="github" revision="lineage-24.0" groups="qcom,motorola" />
-
+  -->
+  
   <project path="agents" name="me-cafebabe-aosp-mainline/android_agents" remote="github" revision="master">
     <linkfile src="AGENTS.md" dest="AGENTS.md" />
     <linkfile src="AGENTS.md" dest="CLAUDE.md" />
